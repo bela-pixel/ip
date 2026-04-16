@@ -1,0 +1,114 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+.w{padding:.5rem 0 2.5rem;font-family:var(--font-sans)}
+
+.flow{display:flex;align-items:center;gap:3px;margin-bottom:1.75rem}
+.st{flex:1;text-align:center;font-size:10px;font-weight:500;padding:6px 3px;border-radius:var(--border-radius-md);border:0.5px solid var(--color-border-tertiary);color:var(--color-text-secondary);line-height:1.5;background:var(--color-background-secondary)}
+.sl{background:#EEEDFE;color:#3C3489;border-color:#AFA9EC}
+.sa{background:#FAEEDA;color:#633806;border-color:#EF9F27}
+.sr{background:#E1F5EE;color:#085041;border-color:#5DCAA5}
+.fw-arr{font-size:11px;color:var(--color-text-tertiary);flex-shrink:0;padding:0 1px}
+
+.cols{display:flex;gap:32px;justify-content:center;margin-bottom:1.25rem}
+.col{flex:0 0 295px}
+.col-hd{text-align:center;font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px;padding:4px 0;border-radius:var(--border-radius-md)}
+.hd-l{color:#3C3489;background:#EEEDFE}
+.hd-r{color:#085041;background:#E1F5EE}
+
+.hg{position:relative;height:268px;margin-bottom:1rem}
+.hx{position:absolute;width:90px;height:104px;clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:10px;font-weight:500;line-height:1.4;padding:10px 6px;cursor:default}
+.hl{background:#EEEDFE;color:#3C3489}
+.hr{background:#E1F5EE;color:#085041}
+.cl{background:#534AB7;color:#fff;font-size:11px}
+.cr{background:#0F6E56;color:#fff;font-size:11px}
+
+@media(prefers-color-scheme:dark){
+  .hl{background:#3C3489;color:#CECBF6}
+  .hr{background:#085041;color:#9FE1CB}
+  .cl{background:#CECBF6;color:#26215C}
+  .cr{background:#9FE1CB;color:#04342C}
+}
+
+.dl{display:flex;flex-direction:column;gap:0}
+.dr{display:flex;align-items:flex-start;gap:8px;padding:6px 0;border-bottom:0.5px solid var(--color-border-tertiary);font-size:12px}
+.dr:last-child{border-bottom:none}
+.pip{width:7px;height:7px;border-radius:1px;flex-shrink:0;margin-top:4px}
+.pl{background:#534AB7}.pr{background:#0F6E56}
+@media(prefers-color-scheme:dark){.pl{background:#AFA9EC}.pr{background:#5DCAA5}}
+.dn{font-weight:500;color:var(--color-text-primary);min-width:82px;flex-shrink:0;font-size:11px}
+.dd{color:var(--color-text-secondary);line-height:1.5}
+
+.joint{margin:0 auto 1.25rem;max-width:622px;background:var(--color-background-secondary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-md);padding:10px 16px;display:flex;align-items:center;gap:12px}
+.jt{font-size:11px;font-weight:500;color:#633806;background:#FAEEDA;border-radius:var(--border-radius-md);padding:3px 10px;white-space:nowrap}
+.jd{font-size:12px;color:var(--color-text-secondary);line-height:1.5}
+</style>
+
+<div class="w">
+
+<div class="flow">
+  <div class="st sl">제작부서<br>퀵검토</div>
+  <div class="fw-arr">›</div>
+  <div class="st">사업팀<br>의견 요청</div>
+  <div class="fw-arr">›</div>
+  <div class="st">원작사<br>판권 문의</div>
+  <div class="fw-arr">›</div>
+  <div class="st sa">제작·사업팀<br>심층 검토</div>
+  <div class="fw-arr">›</div>
+  <div class="st">각색 기획안<br>발송</div>
+  <div class="fw-arr">›</div>
+  <div class="st sr">계약</div>
+</div>
+
+<div class="cols">
+
+  <div class="col">
+    <div class="col-hd hd-l">제작부서 퀵검토</div>
+    <div class="hg">
+      <div class="hx cl" style="left:110px;top:82px">제작부서<br>퀵검토</div>
+      <div class="hx hl" style="left:155px;top:4px">IP 성과<br>데이터</div>
+      <div class="hx hl" style="left:65px;top:4px">장르<br>트렌드</div>
+      <div class="hx hl" style="left:20px;top:82px">각색 구조<br>적합성</div>
+      <div class="hx hl" style="left:65px;top:160px">제작<br>볼륨</div>
+      <div class="hx hl" style="left:155px;top:160px">작화<br>방향성</div>
+      <div class="hx hl" style="left:200px;top:82px">시각화<br>가능성</div>
+    </div>
+    <div class="dl">
+      <div class="dr"><div class="pip pl"></div><div class="dn">IP 성과 데이터</div><div class="dd">누적 조회수·유료 전환율·팬덤 규모·별점 분포</div></div>
+      <div class="dr"><div class="pip pl"></div><div class="dn">장르·트렌드</div><div class="dd">장르 사이클 위치·동일 장르 경쟁작 밀도</div></div>
+      <div class="dr"><div class="pip pl"></div><div class="dn">각색 구조 적합성</div><div class="dd">화당 분량 비율·클리프행어 구조·등장인물 수</div></div>
+      <div class="dr"><div class="pip pl"></div><div class="dn">시각화 가능성</div><div class="dd">캐릭터 외형 매력도·배경 난이도·연출 임팩트</div></div>
+      <div class="dr"><div class="pip pl"></div><div class="dn">제작 볼륨</div><div class="dd">총 예상 화수·팀 구성 규모·선제작 기간</div></div>
+      <div class="dr"><div class="pip pl"></div><div class="dn">작화 방향성</div><div class="dd">스타일 레퍼런스 3편·작가 풀 매칭 가능성</div></div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="col-hd hd-r">사업팀 핵심 검토</div>
+    <div class="hg">
+      <div class="hx cr" style="left:110px;top:82px">사업팀<br>핵심 검토</div>
+      <div class="hx hr" style="left:155px;top:4px">판권<br>가용성</div>
+      <div class="hx hr" style="left:65px;top:4px">플랫폼<br>시장성</div>
+      <div class="hx hr" style="left:20px;top:82px">MG·취득<br>비용</div>
+      <div class="hx hr" style="left:65px;top:160px">수익<br>구조·BEP</div>
+      <div class="hx hr" style="left:155px;top:160px">글로벌<br>가능성</div>
+      <div class="hx hr" style="left:200px;top:82px">계약<br>리스크</div>
+    </div>
+    <div class="dl">
+      <div class="dr"><div class="pip pr"></div><div class="dn">판권 가용성</div><div class="dd">선점 여부·에이전시 구조·협상 가능 상대방</div></div>
+      <div class="dr"><div class="pip pr"></div><div class="dn">플랫폼 시장성</div><div class="dd">MD 수요 확인·피처링 가능성·장르 공백 여부</div></div>
+      <div class="dr"><div class="pip pr"></div><div class="dn">MG·취득 비용</div><div class="dd">선급금 추정 범위·내부 예산 여력·옵션 가능성</div></div>
+      <div class="dr"><div class="pip pr"></div><div class="dn">계약 리스크</div><div class="dd">감수 범위 조율·분쟁 조항·원작자 협상 성향</div></div>
+      <div class="dr"><div class="pip pr"></div><div class="dn">수익 구조·BEP</div><div class="dd">3시나리오 시뮬레이션·BEP 달성 예상 기간</div></div>
+      <div class="dr"><div class="pip pr"></div><div class="dn">글로벌 가능성</div><div class="dd">일본·동남아·북미 판권 사전 수요 조사</div></div>
+    </div>
+  </div>
+
+</div>
+
+<div class="joint">
+  <div class="jt">Stage 4 — 심층 공동 검토</div>
+  <div class="jd">판권 가용 확인 후, 제작부서 6항목 + 사업팀 6항목을 양 팀이 함께 재검토. 이 단계에서 각색 기획안 방향성 최종 합의 후 원작사에 발송.</div>
+</div>
+
+</div>
